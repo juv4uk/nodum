@@ -16,7 +16,7 @@
 
 Не приписуй п'ятьом реченням окремий комерційний, distribution або sublicensing механізм, патентний grant, trademark permission, гарантії, межі відповідальності, termination, юрисдикцію чи dispute process. Не називай ВОЛЬНІСТЬ MIT/GPL/Apache-compatible, copyleft, permissive, public domain, OSI-approved або SPDX-listed. LicenseRef-Volnist — локальний SPDX LicenseRef, не стандартний SPDX ID і не сертифікація.
 
-Повна чинна політика, включно з деталями, перевагами, межами та процедурою агента: [docs/LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Не використовуй недійсний порівняльний опис у LICENSE.uk.md як юридичний висновок.
+Повна чинна політика, включно з деталями, перевагами, межами та процедурою агента: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Не використовуй недійсний порівняльний опис у LICENSE.uk.md як юридичний висновок.
 
 <!-- SENS-DOMAIN-LADDER-2026-10-08:BEGIN -->
 ## Чинна доменна доктрина SENS — для всіх агентів (2026-10-08)
