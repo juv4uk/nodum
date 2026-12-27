@@ -14,7 +14,7 @@
 
 **Реальні переваги тексту:** зрозумілість і короткість; свобода користування, вивчення, зміни й творення нового; взаємність; відмова від панування над наступниками; більше можливостей і менше залежності; рівність автора й отримувача. Це етичні/комунікаційні переваги, не додаткові юридичні гарантії.
 
-Не приписуй п'ятьом реченням окремий комерційний, distribution або sublicensing механізм, патентний grant, trademark permission, гарантії, межі відповідальності, termination, юрисдикцію чи dispute process. Не називай ВОЛЬНІСТЬ MIT/GPL/Apache-compatible, copyleft, permissive, public domain, OSI-approved або SPDX-listed. LicenseRef-Volnist — локальний SPDX LicenseRef, не стандартний SPDX ID і не сертифікація.
+Не приписуй п'ятьом реченням окремий комерційний, distribution або sublicensing механізм, патентний grant, trademark permission, гарантії, межі відповідальності, termination, юрисдикцію чи dispute process. Не називай ВОЛЬНІСТЬ MIT/GPL/Apache-compatible, copyleft, permissive, public domain, OSI-approved або SPDX-listed. LicenseRef-VOLNOSTI — локальний SPDX LicenseRef, не стандартний SPDX ID і не сертифікація.
 
 Повна чинна політика, включно з деталями, перевагами, межами та процедурою агента: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Не використовуй недійсний порівняльний опис у LICENSE.uk.md як юридичний висновок.
 
